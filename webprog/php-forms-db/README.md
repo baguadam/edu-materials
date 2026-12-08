@@ -6,9 +6,8 @@ A PHP-szintaxis és a HTML-generálás átismétléséhez lásd a [PHP alapok](.
 
 - [Űrlapok és bemenetfeldolgozás](#űrlapok-és-bemenetfeldolgozás)
 - [SQLite és SQL](#sqlite-és-sql)
-- [Db osztály](#a-készen-kapott-db-osztály)
-- [ToDo App GET-tel és POST-tal](#todo-app-get-tel-és-post-tal)
-- [Munkamenet, bejelenetkezés, kijelentkezés, auth](#munkamenet-és-a-fesztiválos-feladat)
+- [Db osztály](#db-osztály)
+- [Munkamenet és a fesztiválos feladat](#munkamenet-és-a-fesztiválos-feladat)
 
 ## Űrlapok és bemenetfeldolgozás
 
